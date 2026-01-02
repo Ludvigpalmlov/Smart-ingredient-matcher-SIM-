@@ -1,6 +1,4 @@
-# Project Title
-
-Smart ingredient matcher (SIM) - Building AI course project
+# Smart ingredient matcher (SIM) - Building AI course project
 
 ## Summary
 
