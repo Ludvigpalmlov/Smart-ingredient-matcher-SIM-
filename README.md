@@ -27,15 +27,7 @@ The project uses TF-IDF. This method identifies unique ingredients, like saffron
 One challange is that the SIM can not know if the ingredient in the users pantry or fridge are fresh or past the expiration date. The SIM does not accunt for nutritional balance or medical dietary, like allergies, yet. 
 
 ## What next?
-In the future I would like to add a feature where users specify the purpose of the meal. For example, high protein level, low in fat or extra nutritious. 
-
-How could your project grow and become something even more? What kind of skills, what kind of assistance would you  need to move on? 
-
+In the future I would like to add a feature where users specify the purpose of the meal. For example, high protein level, low in fat or extra nutritious. I would also like to a system that allow the user to input their specifc deitary preferences. For exempale vegetarian, gluten free or personal taste like if they love pasta. One last thing I would like is if the app coult take a photo of your fridge and identify the ingredients.
 
 ## Acknowledgments
-
-* list here the sources of inspiration 
-* do not use code, images, data etc. from others without permission
-* when you have permission to use other people's materials, always mention the original creator and the open source / Creative Commons licence they've used
-  <br>For example: [Sleeping Cat on Her Back by Umberto Salvagnin](https://commons.wikimedia.org/wiki/File:Sleeping_cat_on_her_back.jpg#filelinks) / [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
-* etc
+The project is inspierd by elemenst of ai - Your Ai Idea.
